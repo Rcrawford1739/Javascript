@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        /* Basic styling for readability */
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        nav ul { list-style-type: none; padding: 0; }
+        nav ul li { display: inline; margin-right: 15px; }
+        section { margin-top: 40px; border-top: 1px solid #ccc; padding-top: 20px; }
+        img { width: 150px; height: 100px; border: 1px solid #000; }
+    </style>
+</head>
+<body>
+
+    <h1 id="welcome-message">Welcome to my Portfolio!</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! I'm Ryan, a software development student with a passion for building and designing applications, My true goal is to become a game designer or developer one day!</p>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <p>Here are a few of the projects I've recently completed:</p>
+        
+        <div>
+            <a href="https://github.com/yourUsername/rpg-character-vault" target="_blank">
+                <img src="https://via.placeholder.com/150?text=RPG+Vault" alt="C# RPG Character Vault Project">
+            </a>
+            <a href="https://github.com/yourUsername/php-contacts-db" target="_blank">
+                <img src="https://via.placeholder.com/150?text=Contacts+DB" alt="PHP Contacts Database Application">
+            </a>
+            <a href="https://github.com/yourUsername/sqlite-manager" target="_blank">
+                <img src="https://via.placeholder.com/150?text=SQLite+Manager" alt="C# SQLite Database Manager">
+            </a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <form action="#" method="POST">
+            <label for="senderName">Name:</label><br>
+            <input type="text" id="senderName" name="senderName" required><br><br>
+
+            <label for="emailAddress">Email Address:</label><br>
+            <input type="email" id="emailAddress" name="emailAddress" required><br><br>
+
+            <label for="subject">Subject:</label><br>
+            <input type="text" id="subject" name="subject" required><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <script>
+        // Prompt the user for their name as soon as the page loads
+        let visitorName = prompt("Welcome! Please enter your name:");
+
+        // Check if the user entered a name (didn't click cancel or leave it blank)
+        if (visitorName !== null && visitorName.trim() !== "") {
+            // Dynamically update the h1 element with the personalized greeting
+            document.getElementById("welcome-message").innerText = "Welcome, " + visitorName + "!";
+        }
+    </script>
+
+</body>
+</html>
